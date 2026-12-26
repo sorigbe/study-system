@@ -1,0 +1,14 @@
+# Formatierung des Übungsblatts
+
+Allgemeine Strukturvorgaben für das in Schritt 4 erzeugte Übungsblatt. Kein festes Template — die konkrete Umsetzung (Tabelle vs. Liste, Nummerierungsstil) darf sich am Quellmaterial orientieren, aber folgende Punkte sind in jedem generierten Blatt verbindlich:
+
+- **Aufgaben klar getrennt:** jede Aufgabe bekommt eine eigene Überschrift (`## Aufgabe N` — ohne Kurztitel oder sonstigen Zusatz) und wird durch eine horizontale Trennlinie (`---`) von der nächsten Aufgabe abgesetzt. Kein Kurztitel, da dieser das Thema/den Lösungsansatz der Aufgabe vorab verraten kann.
+- **Teilaufgaben klar erkennbar:** Teilaufgaben (a, b, c, …) werden durchgehend gleich markiert (z.B. `a)`, `b)`, `c)` als eigener Absatz oder eigene Zeile) — nie im Fließtext einer anderen Teilaufgabe versteckt. Jede Teilaufgabe beginnt auf einer neuen Zeile.
+- **Tabellen als Tabellen:** Zuordnungsaufgaben, Wahr/Falsch-Listen und mehrspaltige Datenreihen (z.B. Zeitreihen-Tabellen) werden als Markdown-Tabelle dargestellt, nicht als Fließtext oder Aufzählung — das entspricht der Vorlage in typischem Übungsmaterial und bleibt beim Ausdrucken/Bearbeiten lesbar.
+- **Formeln konsistent:** wenn das Quellmaterial Formeln in mathematischer Notation verwendet, wird diese Notation im generierten Blatt beibehalten (nicht durch Fließtext-Beschreibung ersetzt).
+- **LaTeX so schreiben, dass es rendert:** Jede Display-Formel `$$…$$` steht in einer eigenen Zeile, mit einer Leerzeile davor und danach, nie direkt unter einem Satz im selben Absatz (sonst rendert der ganze Absatz nicht, auch die Inline-Formeln darin). Inline-Formeln `$…$` bleiben im Fließtext. In Listenpunkten und Tabellenzellen nur Inline-Formeln. Vor der Ablage einmal prüfen, dass keine `$$`-Zeile direkt an Text grenzt. Gilt ebenso für die Lösungsdatei. Wann inline und wann Display: `formeln-im-chat.md`.
+- **Keine Vermischung mit Lösungen:** Platzhalter für Antworten (Ankreuzfelder, Leerzeilen, leere Tabellenzellen) dürfen angedeutet werden, aber nie mit Lösungswerten befüllt — das gilt unabhängig von Constraint „getrennte Dateien" zusätzlich für die visuelle Gestaltung des Aufgabenblatts selbst.
+- **Ausnahme fremde Lösung:** Verlangt eine Aufgabe, eine fertige Lösung zu prüfen oder Wege zu vergleichen, gehört diese Lösung zur Aufgabenstellung und steht auf dem Blatt, sichtbar abgesetzt (etwa als Zitatblock) und überall gleich dargestellt (`aufgabenarten.md`). Die eigene Lösungsdatei bleibt getrennt.
+- **Punktzahlen übernehmen, falls vorhanden:** trägt das Original Punktangaben (z.B. „(5 Punkte)"), werden diese sinngemäß in der neuen Aufgabe beibehalten, sofern Umfang und Schwierigkeit der neuen Aufgabe vergleichbar sind.
+
+Ein PDF baut ein Skript aus genau dieser `.md`, ohne sie zu verändern (`pdf-layout.md`). Keine Raw-LaTeX- oder Layout-Marker in die `.md` schreiben.
